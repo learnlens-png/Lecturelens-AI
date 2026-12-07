@@ -1,0 +1,1 @@
+# LectureLens AI v1.2\n\n- Added offline editable lesson workspace.\n- Added browser-local save/restore and JSON import/export.\n- Added editable transcript before live pipeline publish.\n- Added offline workspace link from demo walkthrough.\n- Offline sample mode is explicitly labelled; it does not claim live AI processing.\n

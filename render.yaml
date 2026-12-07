@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: lecturelens-ai-demo
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: APP_SECRET
+        generateValue: true
+      - key: DATABASE_PATH
+        value: ./lecturelens.db
+      - key: FRONTEND_ORIGINS
+        value: https://*.onrender.com
